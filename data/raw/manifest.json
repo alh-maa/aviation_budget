@@ -1,0 +1,335 @@
+{
+  "description": "Verified workbook reference, supplied O-1 source PDFs and extraction catalog. Original source paths and physical pages are preserved in extracted records.",
+  "files": [
+    {
+      "file": "US_Military_Aviation_Historical_Data.xlsx",
+      "sha256": "b075db7c08e05e680805a327a3f07ef5a2fcb24d4029e5e86e27423ec0f04e7f",
+      "size_bytes": 590783,
+      "retrieved_at_utc": "2026-10-27T18:44:13+00:00",
+      "origin": "Historical collection workbook built from local O-1 PDFs by the predecessor project"
+    },
+    {
+      "file": "pdfs/FY2021_o1.pdf",
+      "sha256": "dae443ad89b0585d029dc957870f63d965d76c60e82172d95a6217b725031d7b",
+      "size_bytes": 7381465,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2022_o1.pdf",
+      "sha256": "e331c1b6743343a7ef11043f200c10dbd4bc60c064d7964c5b68fe0b811132ad",
+      "size_bytes": 11925451,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2023_o1.pdf",
+      "sha256": "cfeaaf98f856da26700cdd762001390b8404e6fdb8fe36bc5816d8de61a07cac",
+      "size_bytes": 8249329,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2024.pdf",
+      "sha256": "f505f837e1fed3f09e6129eb24294f0971a898c1e919f0b53b17866456f459da",
+      "size_bytes": 9878990,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2025_o1.pdf",
+      "sha256": "6d6e7d3d017b89b481a9e09a3077d6b859b2af9e69eb1e9ad17558f1941fb279",
+      "size_bytes": 19520773,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2026_DoDBudget.pdf",
+      "sha256": "9b2464104addf49799d91132a4ea846250c58a7f2d17edc7dcab23db704b2852",
+      "size_bytes": 1197297,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "pdfs/FY2027_o1.pdf",
+      "sha256": "3c9d24dd680d5f603af7ab141c45659ceabdc4ce305287b1d6dab690fe93bdca",
+      "size_bytes": 2262567,
+      "origin": "Original public O-1 source PDF supplied in CPP_ML.zip"
+    },
+    {
+      "file": "extraction_catalog.json",
+      "sha256": "7572ad1b12faa99b0c0a51b981651b3165d7ee7bfefee5e592488b06977f5701",
+      "size_bytes": 31692,
+      "origin": "43 reference identifiers from CPP_ML.zip/data/processed/program_catalog.csv; stored as JSON to preserve leading zeros"
+    },
+    {
+      "file": "pdfs/FY2016_q4_execution.pdf",
+      "sha256": "ca0fb822c545614f1aedd4f5d30c9b818d22aefa5cfff42fc9d4745997da261f",
+      "size_bytes": 757151,
+      "origin": "Public Fourth Quarter O&M Budget Execution report for FY2016 (scanned images), supplied by the project team"
+    },
+    {
+      "file": "pdfs/FY2017_q4_execution.pdf",
+      "sha256": "d3c65ba24795539de7b86a3694123c8610cc7913adeee248d3cc0618e5a48ce2",
+      "size_bytes": 1610803,
+      "origin": "Public Fourth Quarter O&M Budget Execution report for FY2017 (scanned images), supplied by the project team"
+    },
+    {
+      "file": "pdfs/FY2018_q4_execution.pdf",
+      "sha256": "98355285d97e162764dd886092dbdb6b65cfaf4eb173ee90f5b9c666a22f9e83",
+      "size_bytes": 2216657,
+      "origin": "Public Fourth Quarter O&M Budget Execution report for FY2018 (scanned images), supplied by the project team"
+    },
+    {
+      "file": "pdfs/FY2019_q4_execution.pdf",
+      "sha256": "3bdade226a2024e8398ae37126eb9e3a48a8d066ffc25fda5c62ca187e86cfb2",
+      "size_bytes": 1157249,
+      "origin": "Public Fourth Quarter O&M Budget Execution report for FY2019 (scanned images), supplied by the project team"
+    },
+    {
+      "file": "pdfs/FY2020_q4_execution.pdf",
+      "sha256": "322428d5a017127fd77e8b601bc87e6158f61cb4b0daa91d90f8f0bdb278b532",
+      "size_bytes": 2164348,
+      "origin": "Public Fourth Quarter O&M Budget Execution report for FY2020 (scanned images), supplied by the project team"
+    },
+    {
+      "file": "q4_execution_transcription.csv",
+      "sha256": "5325cb9dafbe336d3b86c311098f9c1dd38c5e5a5eaad0790f7ae267b8d6f3e8",
+      "size_bytes": 38746,
+      "origin": "Selected lines transcribed from the FY2016-FY2020 Q4 execution reports by scripts/transcribe_q4_execution.py; re-checked by tests/test_q4_execution.py"
+    },
+    {
+      "file": "pdfs/FY2016_q3_execution.pdf",
+      "sha256": "1543d6c5f764ab0d9711062b4b5def4b8cb2ad8619fb4db7172aeb665cf52ed0",
+      "size_bytes": 1215130,
+      "origin": "Public DoD Comptroller O&M Budget Execution, Third Quarter report (text layer), supplied by the team"
+    },
+    {
+      "file": "pdfs/FY2017_q3_execution.pdf",
+      "sha256": "4a92d6b46757363568a6da7b98021ed15101e3b7131ce4a28b5bb16c0103a179",
+      "size_bytes": 794503,
+      "origin": "Public DoD Comptroller O&M Budget Execution, Third Quarter report (text layer), supplied by the team"
+    },
+    {
+      "file": "pdfs/FY2018_q3_execution.pdf",
+      "sha256": "0b6dccbc1296a9cf7e8eeca408847f4cb0b7e9dc9c7ed19830b4ba7e01836131",
+      "size_bytes": 1120482,
+      "origin": "Public DoD Comptroller O&M Budget Execution, Third Quarter report (text layer), supplied by the team"
+    },
+    {
+      "file": "pdfs/FY2019_q3_execution.pdf",
+      "sha256": "7c00794fb93ee0d9f942f5ac9419016d811bdf2615bb6fc9c76291ff351d61d8",
+      "size_bytes": 2252638,
+      "origin": "Public DoD Comptroller O&M Budget Execution, Third Quarter report (text layer), supplied by the team"
+    },
+    {
+      "file": "pdfs/fy27_Green_Book.pdf",
+      "sha256": "ce4062aa4e2b5ba517c7e8c6771522d38998a3774da552beef6d8c810c1c00fb",
+      "size_bytes": 6986428,
+      "origin": "Public DoD Comptroller National Defense Budget Estimates for FY 2027 (Green Book), supplied by the team"
+    },
+    {
+      "file": "fy2027_om_overview_split.csv",
+      "sha256": "d4021c09f6be33ce896905bacde90c037867cd6e89320cfeb457b82e080fd172",
+      "size_bytes": 1786,
+      "origin": "Transcription of O&M Overview p6 (image table): FY2027 discretionary/mandatory by account"
+    },
+    {
+      "file": "mandatory_adjustments.csv",
+      "sha256": "d51a9318d7398517d6a826f8adf894e7293e2b407b07073b8d2ee9c9bc287af5",
+      "size_bytes": 321,
+      "origin": "Documented mandatory amounts removed from printed totals (source page per row)"
+    },
+    {
+      "file": "pdfs/AirForce/FY27 Air Force O&M Volume I.pdf.pdf",
+      "sha256": "ff613b80793bd9babbb2bbb604678566ba59dd73a82f8a3a4774d08d97dd8453",
+      "size_bytes": 5945543,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY27 Air Force O&M Volume II.pdf.pdf",
+      "sha256": "95e28ce8188a51e5d46971185389a55d7da3ee36e6b9a6eff990825195fcdb75",
+      "size_bytes": 3689673,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY27_Air_Force_MILPERS.pdf",
+      "sha256": "65f809cdf2c68b57c695631772d84d64075a8d91eb354b83344e5aca9236a197",
+      "size_bytes": 1158426,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY27_Air_Force_MILCON.pdf",
+      "sha256": "00dfc8f10478579ee5d4c0ce84a9a6ac0f966feca33ac59a5b5543e83f69f6c4",
+      "size_bytes": 14027864,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY27_Air_Force_Aircraft_Procurement_Volume_I.pdf",
+      "sha256": "98e2c1677d8d5cef0b576c867ff84b8ed0e34694d5081b36db2bb554efda5462",
+      "size_bytes": 6131452,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY27_Air_Force_Aircraft_Procurement_Volume_II.pdf",
+      "sha256": "e761e6fd78d67c6cca5babaea3eba36c2fec45a5ec3acfa1bde23e89fe10eb93",
+      "size_bytes": 10737915,
+      "origin": "Public Department of the Air Force FY 2027 budget justification book, supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY25_Air_Force_Aircraft_Procurement_Vol_I.pdf",
+      "sha256": "b6820f71d7c72329f5b318543d75a561e3af5bc0d4b98b2024f7a8d8c4eee5e0",
+      "size_bytes": 8263657,
+      "origin": "Public Department of the Air Force budget justification book (earlier edition, for backtracking), supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY25_Air_Force_Aircraft_Procurement_Vol_II.pdf",
+      "sha256": "4f9d0abfea2cf3d50dedcd803fa89615fdd8964e4cfa9b3379c1d036b85a6905",
+      "size_bytes": 12118329,
+      "origin": "Public Department of the Air Force budget justification book (earlier edition, for backtracking), supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY25_Air_Force_Operations_and_Maintenance_Vol_II.pdf",
+      "sha256": "fcecaec270c7b292fdd30d009b8917ef4670e4b7b3646a8f00d97765fb7623c6",
+      "size_bytes": 5812306,
+      "origin": "Public Department of the Air Force budget justification book (earlier edition, for backtracking), supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY26_Air_Force_Aircraft_Procurement_Vol_I.pdf",
+      "sha256": "528d14414585406684021e04e74632cccf4b40f8ba039f89f8af1ddebc7bc01e",
+      "size_bytes": 6960806,
+      "origin": "Public Department of the Air Force budget justification book (earlier edition, for backtracking), supplied by the team"
+    },
+    {
+      "file": "pdfs/AirForce/FY26_Air_Force_Aircraft_Procurement_Vol_II.pdf",
+      "sha256": "8ef7d90e37f4efeaf2d01840ead847afe1953b6591ec3c63cac218fa95e93c39",
+      "size_bytes": 9909160,
+      "origin": "Public Department of the Air Force budget justification book (earlier edition, for backtracking), supplied by the team"
+    },
+    {
+      "file": "program_line_map.csv",
+      "sha256": "b3d59be25a926a8bde520484f6b2bc972d64fc47f473839c71d719ff2ce1fa85",
+      "size_bytes": 916,
+      "origin": "Program-to-budget-line mapping with verbatim evidence and page from the FY2027 Air Force books"
+    }
+  ],
+  "upstream_o1_exhibits": [
+    {
+      "budget_vintage": 2021,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2021/",
+      "source_file": "incoming/FY2021_o1.pdf",
+      "source_sha256": "dae443ad89b0585d029dc957870f63d965d76c60e82172d95a6217b725031d7b",
+      "printed_publication_month": "2020-02",
+      "local_file": "pdfs/FY2021_o1.pdf",
+      "baseline_first_page": 246,
+      "baseline_last_page": 321
+    },
+    {
+      "budget_vintage": 2022,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2022/",
+      "source_file": "incoming/FY2022_o1.pdf",
+      "source_sha256": "e331c1b6743343a7ef11043f200c10dbd4bc60c064d7964c5b68fe0b811132ad",
+      "printed_publication_month": "2021-05",
+      "local_file": "pdfs/FY2022_o1.pdf",
+      "baseline_first_page": 220,
+      "baseline_last_page": 256
+    },
+    {
+      "budget_vintage": 2023,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2023/",
+      "source_file": "incoming/FY2023_o1.pdf",
+      "source_sha256": "cfeaaf98f856da26700cdd762001390b8404e6fdb8fe36bc5816d8de61a07cac",
+      "printed_publication_month": "2022-04",
+      "local_file": "pdfs/FY2023_o1.pdf",
+      "baseline_first_page": 275,
+      "baseline_last_page": 354
+    },
+    {
+      "budget_vintage": 2024,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2024/",
+      "source_file": "incoming/FY2024.pdf",
+      "source_sha256": "f505f837e1fed3f09e6129eb24294f0971a898c1e919f0b53b17866456f459da",
+      "printed_publication_month": "2023-03",
+      "local_file": "pdfs/FY2024.pdf",
+      "baseline_first_page": 253,
+      "baseline_last_page": 310
+    },
+    {
+      "budget_vintage": 2025,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2025/",
+      "source_file": "incoming/FY2025_o1.pdf",
+      "source_sha256": "6d6e7d3d017b89b481a9e09a3077d6b859b2af9e69eb1e9ad17558f1941fb279",
+      "printed_publication_month": "2024-03",
+      "local_file": "pdfs/FY2025_o1.pdf",
+      "baseline_first_page": 274,
+      "baseline_last_page": 340
+    },
+    {
+      "budget_vintage": 2026,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2026/",
+      "source_file": "incoming/FY2026_DoDBudget.pdf",
+      "source_sha256": "9b2464104addf49799d91132a4ea846250c58a7f2d17edc7dcab23db704b2852",
+      "printed_publication_month": "2025-06",
+      "local_file": "pdfs/FY2026_DoDBudget.pdf",
+      "baseline_first_page": 1,
+      "baseline_last_page": null
+    },
+    {
+      "budget_vintage": 2027,
+      "source_url": "https://comptroller.war.gov/Budget-Materials/Budget2027/",
+      "source_file": "incoming/FY2027_o1.pdf",
+      "source_sha256": "3c9d24dd680d5f603af7ab141c45659ceabdc4ce305287b1d6dab690fe93bdca",
+      "printed_publication_month": "2026-04",
+      "local_file": "pdfs/FY2027_o1.pdf",
+      "baseline_first_page": 1,
+      "baseline_last_page": null
+    }
+  ],
+  "actuals_recovery": {
+    "observations": 58,
+    "audit_rows": 60,
+    "storage": "Main workbook: O1_Observations, Annual_Funding and Recovery_Audit sheets",
+    "method": "Verified headers, fixed native column geometry, existing-column checks and independent rendered-cell OCR",
+    "outcome_years": [
+      2019,
+      2020
+    ],
+    "publication_vintages": [
+      2021,
+      2022
+    ],
+    "unmatched_line": "1806N:01:1A4N is absent from both early baseline exhibits; not spliced or imputed",
+    "evaluation": "Retrospective data extension; original validation/test years unchanged"
+  },
+  "workbook_container_check": {
+    "previous_container": {
+      "sha256": "0281bfd6d8bab7c2b3842162b7e37c75efa861b349347f4e2243d9042babb1db",
+      "size_bytes": 593884
+    },
+    "reason": "Workbook container changed outside the analysis pipeline; verification did not rewrite the workbook.",
+    "validation": "All six prepared CSV tables exactly match the preceding snapshot; stored historical audit tests pass.",
+    "scope": "Checks cover pipeline-consumed data and stored recovery audit, not every ancillary workbook sheet."
+  },
+  "extraction_code_origin": {
+    "archive": "CPP_ML.zip",
+    "scripts": [
+      "scripts/build_historical_workbook.py",
+      "scripts/extract_o1_reading_pack.py"
+    ],
+    "adaptation": "Native word grouping, fixed column geometry, printed header checks and wrapped titles; scoped to O-1, without quarterly execution or Apple Vision runtime."
+  },
+  "sources_not_bundled": [
+    {
+      "file": "pdfs/FY2027_OM_Overview.pdf",
+      "sha256": "48e38adbe62685a662c76f77ed6c1a0c5a321c6e8eb93c228df5710b3b4c50fa",
+      "size_bytes": 20645084,
+      "note": "FY 2027 O&M Overview (DoD Comptroller Budget Materials). Only page 6 is used; it is an image table transcribed in fy2027_om_overview_split.csv and cross-checked against Green Book totals."
+    },
+    {
+      "file": "pdfs/AirForce/FY24_Air_Force_Operations_and_Maintenance_Vol_II.pdf",
+      "sha256": "d0e3cee94bde8a51a5b69c42546af8d85c70182a986f1e9d2f36ff81c02c3068",
+      "size_bytes": 3444646,
+      "note": "FY 2024 Air Force O&M Vol II. Its PB-61 depot table is a page image; not read."
+    },
+    {
+      "file": "pdfs/AirForce/FY26_Air_Force_Operations_and_Maintenance_Vol_II.pdf",
+      "sha256": "6b2cc8fb7ccf495462875b5e00aa84a396c4ca5b9dcbae74600182bee2e399cc",
+      "size_bytes": 6255946,
+      "note": "FY 2026 Air Force O&M Vol II. Its PB-61 depot table is a page image; not read."
+    }
+  ]
+}

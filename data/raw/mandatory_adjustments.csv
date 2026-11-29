@@ -1,0 +1,2 @@
+line_id,budget_vintage,fiscal_year,stage,component,mandatory_amount,reason,source_file,source_pdf_page
+3400F:01:011D,2027,2025,actual,Total,350000,"FY2025 actual includes mandatory (reconciliation, INDOPACOM) funding; the model compares discretionary amounts",data/raw/pdfs/AirForce/FY27 Air Force O&M Volume I.pdf.pdf,6

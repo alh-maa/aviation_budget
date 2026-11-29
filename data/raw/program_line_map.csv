@@ -1,0 +1,4 @@
+program_id,program_name,service,line_id,relation,link_basis,evidence_file,evidence_pdf_page,evidence_text
+f35a,F-35A Lightning II,Air Force,3400F:01:011W,Sustainment (contractor logistics support),Named in the line's OP-5 exhibit,data/raw/pdfs/AirForce/FY27 Air Force O&M Volume I.pdf.pdf,144,"Global Precision Attack - F-35 ... $566,918 (FY2027 program increase); p140: mandatory funds are for F-35 Sustainment requirements"
+f35a,F-35A Lightning II,Air Force,3400F:01:011Y,Flying hours,Named in the line's OP-5 exhibit,data/raw/pdfs/AirForce/FY27 Air Force O&M Volume I.pdf.pdf,155,The mandatory funds are for F-35 Flying Hour requirements
+f35a,F-35A Lightning II,Air Force,3400F:01:011M,Depot maintenance,"PB-61 depot program lists F-35 rows; the SAG split is not printed",data/raw/pdfs/AirForce/FY27 Air Force O&M Volume II.pdf.pdf,65,PB-61 Depot Maintenance Program: F-35 funded and required by maintenance type
